@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=2EBD63&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Sam;Full-Stack+Developer;Working+Student+at+Cargobeamer;CS+Student+at+MLU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=2EBD63&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Sam;Full-Stack+Developer;Working+Student+at+Cargobeamer;Business+Informatics+Student+at+MLU" alt="Typing SVG" />
 </div>
 
 ---
@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 - 💻 **Working Student - Software Development** at Cargobeamer AG (Leipzig)
-- 🎓 **Computer Science (B.Sc.)** at Martin Luther University Halle-Wittenberg
+- 🎓 **Wirtschaftsinformatik (Business Informatics, B.Sc.)** at Martin Luther University Halle-Wittenberg
 - 📱 Developing Android icon pack apps on Google Play
 - 🏗️ Building full-stack prototypes, data pipelines, and AI workflows in my day-to-day
 - 🐳 Docker, CI/CD, async scraping, cloud infrastructure
