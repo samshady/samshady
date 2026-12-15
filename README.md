@@ -1,47 +1,35 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=2EBD63&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Sam;Full-Stack+Developer;Working+Student+at+Cargobeamer;Business+Informatics+Student+at+MLU" alt="Typing SVG" />
-</div>
+# Hi, I'm Sam
+
+Building local-first web tools, browser extensions, data radars, and practical apps. Studying Business Informatics (Wirtschaftsinformatik, B.Sc.) in Germany.
+
+- **Portfolio:** [samrana.de](https://samrana.de)
+- **Web Playground & Radars:** [samshady.dev](https://samshady.dev)
+- **LinkedIn:** [linkedin.com/in/samshady](https://www.linkedin.com/in/samshady/)
 
 ---
 
-## 👨‍💻 About Me
+## Featured Projects
 
-- 💻 **Working Student - Software Development** at Cargobeamer AG (Leipzig)
-- 🎓 **Wirtschaftsinformatik (Business Informatics, B.Sc.)** at Martin Luther University Halle-Wittenberg
-- 📱 Developing Android icon pack apps on Google Play
-- 🏗️ Building full-stack prototypes, data pipelines, and AI workflows in my day-to-day
-- 🐳 Docker, CI/CD, async scraping, cloud infrastructure
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" />
-</div>
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| [**langdock-exporter**](https://github.com/samshady/langdock-exporter) | 100% local, read-only MV3 browser extension for backing up Langdock chats, Canvas docs, projects, files, skills, workflows & knowledge bases to Markdown, ZIP, or a local folder | TypeScript, Vite, MV3, fflate |
+| [**tier-builder**](https://github.com/samshady/tier-builder) | Interactive tier-list maker ([tier.samshady.dev](https://tier.samshady.dev)) | TypeScript, React, Tailwind CSS, Cloudflare Workers |
+| [**safestep**](https://github.com/samshady/safestep) | Bilingual personal safety & emergency quick-reference PWA for Germany ([safety.samshady.dev](https://safety.samshady.dev)) | TypeScript, React, Vite, Cloudflare Workers |
+| [**halle-cafes**](https://github.com/samshady/halle-cafes) | Curated specialty coffee & cafe guide for Halle (Saale) ([cafes.samshady.dev](https://cafes.samshady.dev)) | JavaScript, Python, Cloudflare Workers |
+| [**iem-radar**](https://github.com/samshady/iem-radar) / [**watch-radar**](https://github.com/samshady/watch-radar) / [**retro-handhelds-radar**](https://github.com/samshady/retro-handhelds-radar) | Client-side comparison radars & guides ([iems](https://iems.samshady.dev), [watches](https://watches.samshady.dev), [handhelds](https://handhelds.samshady.dev)) | HTML, JS, Python |
 
 ---
 
-## 📫 Contact
+## Core Stack
 
-<div align="center">
-  <a href="https://samrana.de"><img src="https://img.shields.io/badge/Website-samrana.de-2EBD63?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/samshady/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=samshady&style=flat-square&color=blue" alt="" />
-</div>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
